@@ -1,0 +1,1 @@
+Le plongeur croit saisir un corps. La main le saisit en retour.
