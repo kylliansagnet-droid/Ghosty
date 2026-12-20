@@ -12,4 +12,5 @@ Créé le 19 décembre 2026 (demande de Kyllian : décider avec des chiffres, ta
 | 5 | Harrison Okene (long 2 min 25) | 18/12/2026 soir | 19/12/2026 matin | 236 / 2 | 69 / 3 | 5 | Facebook 231 vues ; sans avis Claude (session alors déconnectée) |
 | 6 | Roy Sullivan foudre (court 53,5 s) | 19/12/2026 matin | 19/12/2026 soir | 247 / 3 | 9 / 1 | 1 | Avis Claude intégré ; YouTube/Instagram relevés vers 17h20, TikTok à la publication du soir |
 | 7 | Vesna Vulović chute 10 160 m (long 2 min 10) | 19/12/2026 soir | 20/12/2026 matin | 251 / 1 | 77 / 4 | 29 | Facebook 240 vues ; avis Claude intégré en débat 2 tours |
-| 8 | Wenceslao Moguel fusillé (court 52,3 s) | 20/12/2026 matin | à relever | — | — | — | Avis Claude intégré (accroche officier, question récit/sources) ; publication décalée à la mi-journée |
+| 8 | Wenceslao Moguel fusillé (court 52,3 s) | 20/12/2026 matin | 20/12/2026 soir | 240 / 1 | 19 / 2 | 174 | Facebook 266 vues ; avis Claude intégré ; publication décalée à la mi-journée |
+| 9 | Mauro Prosperi Sahara (long 2 min 48) | 20/12/2026 soir | à relever | — | — | — | Avis Claude intégré (contestation assumée) ; TikTok en examen à la publication ; publié en avance sur la fenêtre 19h-20h |
