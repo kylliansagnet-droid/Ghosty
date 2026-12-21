@@ -14,4 +14,5 @@ Créé le 19 décembre 2026 (demande de Kyllian : décider avec des chiffres, ta
 | 7 | Vesna Vulović chute 10 160 m (long 2 min 10) | 19/12/2026 soir | 20/12/2026 matin | 251 / 1 | 77 / 4 | 29 | Facebook 240 vues ; avis Claude intégré en débat 2 tours |
 | 8 | Wenceslao Moguel fusillé (court 52,3 s) | 20/12/2026 matin | 20/12/2026 soir | 240 / 1 | 19 / 2 | 174 | Facebook 266 vues ; avis Claude intégré ; publication décalée à la mi-journée |
 | 9 | Mauro Prosperi Sahara (long 2 min 48) | 20/12/2026 soir | 21/12/2026 matin | 258 / 3 | 93 / 6 | 25 | Facebook 232 vues ; TikTok public (examen terminé), durée moy. visionnage TikTok 5,35 s, 0,78 % en entier ; avis Claude intégré |
-| 10 | Anna Bågenholm 13,7 °C (court 54,1 s) | 21/12/2026 matin | à relever | — | — | — | Avis Claude intégré après débat 2 tours (question binaire 9/24 dans la vidéo) ; publié dans la fenêtre 7h-9h |
+| 10 | Anna Bågenholm 13,7 °C (court 54,1 s) | 21/12/2026 matin | 21/12/2026 soir | 247 / 1 | 4 / 1 | 7 | Facebook 344 vues, 1 engagement ; avis Claude intégré après débat 2 tours ; publié dans la fenêtre 7h-9h |
+| 11 | Poon Lim 133 jours radeau (long 2 min 26) | 21/12/2026 soir | à relever | — | — | — | Avis Claude intégré (script resserré, question du capitaine) ; TikTok public après examen ; IG publié vers 17h54 faute de planification |
